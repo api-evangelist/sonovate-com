@@ -1,4 +1,4 @@
-# Sonovate Com
+# Sonovate
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,92 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Sonovate Com is a company surfaced via the API Evangelist harvest backlog (source: secondary-market-caplight) and added to the network as a stub for full-pipeline profiling.
-- https://sonovate.com
+Sonovate provides a funding and payments platform for recruitment agencies, staffing platforms and consultancies. Founded in 2011, it helps modern workforce businesses manage cash flow, pay workers, and automate back‑office operations across 40+ countries, supporting over 3,300 customers with £9bn+ funded since 2014.
+
+**Areas:** Funding · Payments · Recruitment · Staffing Platforms · Consultancies · APIs · Back Office Automation
+
+## Sonovate on APIs.io
+
+Everything profiled for Sonovate is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/sonovate-com/](https://apis.io/providers/sonovate-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Sonovate API](https://apis.io/apis/sonovate-com/sonovate-api/) — Sonovate offers a funding and payments platform with APIs for recruitment agencies, staffing platforms and consultancies.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Sonovate Domain Security](https://apis.io/security/sonovate-com/sonovate-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://sonovate.com)
+- [Documentation](https://help.sonovate.com/)
+- [Getting started](https://www.sonovate.com/blog/four-reasons-recruiters-cant-close-on-their-first-call/)
+- [Blog](https://www.sonovate.com/blog/)
+- [Terms of service](https://www.sonovate.com/terms-and-conditions/)
+- [Privacy policy](https://www.sonovate.com/privacy/)
+- [GitHub](https://github.com/Sonovate)
+
+## API Evangelist rating
+
+**Kin Score 17.1** — emerging · rubric 0.27.0 · scored 2026-12-14
+
+| Facet | Score |
+|---|---|
+| Discoverability | 58.9 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 5.3 |
+| Developer ergonomics | 23.8 |
+| Access clarity | 34.2 |
+
+**Agent readiness 3.1** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 12.5** — Payments
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sonovate-com/](https://apis.io/providers/sonovate-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Sonovate: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/sonovate-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
